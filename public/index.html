@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f0e3">
+    <meta name="description" content="Микросвязь — браузерный мессенджер в корпусе микроволновки. Настройся на канал и выходи в эфир.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Микросвязь">
+    <meta property="og:title" content="Микросвязь — горячая связь">
+    <meta property="og:description" content="Мессенджер в корпусе микроволновки. Три общих канала, один горячий эфир.">
+    <title>Микросвязь — горячая связь</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Unbounded:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="i-oven" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><rect x="5" y="8" width="10" height="8" rx="1"/><path d="M18 9h1m-1 3h1M5 19v2m14-2v2"/></symbol>
+      <symbol id="i-wave" viewBox="0 0 24 24"><path d="M3 7c3.5 0 2.5-2 6-2s2.5 2 6 2 2.5-2 6-2M3 13c3.5 0 2.5-2 6-2s2.5 2 6 2 2.5-2 6-2M3 19c3.5 0 2.5-2 6-2s2.5 2 6 2 2.5-2 6-2"/></symbol>
+      <symbol id="i-popcorn" viewBox="0 0 24 24"><path d="m5 10 2 10h10l2-10H5Zm5 3 .5 5m3.5-5-.5 5M6 10a3 3 0 0 1 3-5 3 3 0 0 1 5.5 0A3 3 0 0 1 18 10"/></symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 15A8.5 8.5 0 0 1 9 4a8.5 8.5 0 1 0 11 11Z"/><path d="M17 4v6m-3-3h6"/></symbol>
+      <symbol id="i-radio" viewBox="0 0 24 24"><path d="M8 8a5.5 5.5 0 0 0 0 8m8-8a5.5 5.5 0 0 1 0 8M5 5a10 10 0 0 0 0 14M19 5a10 10 0 0 1 0 14"/><circle cx="12" cy="12" r="1.4" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.3 9a2.75 2.75 0 0 1 5.4.5c0 1.7-2.7 2-2.7 3.7m0 3.2h.01"/></symbol>
+      <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4m-6 7-1 1a3.5 3.5 0 1 1-5-5l4-4a3.5 3.5 0 0 1 5 0m5 0 1-1a3.5 3.5 0 1 1 5 5l-4 4a3.5 3.5 0 0 1-5 0" transform="translate(1 0) scale(.92 1)"/></symbol>
+      <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></symbol>
+      <symbol id="i-volume" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4Zm12 0a4 4 0 0 1 0 6m2.5-8.5a7.5 7.5 0 0 1 0 11"/></symbol>
+      <symbol id="i-muted" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4Zm12 1 4 4m0-4-4 4"/></symbol>
+      <symbol id="i-send" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+      <symbol id="i-caret" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+      <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3"/><path d="M5 19v-1a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v1"/></symbol>
+      <symbol id="i-edit" viewBox="0 0 24 24"><path d="m4 20 4.5-1 11-11-3.5-3.5-11 11L4 20Zm10-13.5 3.5 3.5"/></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7Z" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+      <symbol id="i-zap" viewBox="0 0 24 24"><path d="m13 2-8 12h6l-1 8 9-12h-7l1-8Z"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    </svg>
+
+    <header class="topbar">
+      <div class="wrap topbar-inner">
+        <a class="brand" href="/" aria-label="Микросвязь — на главную">
+          <span class="brand-icon"><svg><use href="#i-oven"/></svg></span>
+          <span><strong>микросвязь<span>.</span></strong><small>БЫТОВОЙ МЕССЕНДЖЕР</small></span>
+        </a>
+        <div class="topbar-actions">
+          <span class="on-air"><i></i> В ЭФИРЕ</span>
+          <button class="about-button" type="button" data-action="help" aria-label="Что это?"><svg><use href="#i-help"/></svg> <span>Что это?</span></button>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="intro" aria-labelledby="title">
+        <div class="intro-text">
+          <div class="eyebrow"><span><svg><use href="#i-radio"/></svg></span> ОТКРЫТАЯ ЧАСТОТА <b>2,45 ГГц</b></div>
+          <h1 id="title">ГОРЯЧАЯ <em>СВЯЗЬ.</em></h1>
+          <p>Мессенджер в корпусе микроволновки. <span>Выходи в эфир.</span></p>
+        </div>
+        <div class="schematic" aria-hidden="true">
+          <svg viewBox="0 0 188 90" fill="none">
+            <path d="M5 7v76m-4-72 8-8M1 87l8-8M16 84h151m-146-4-8 8m157-8-8 8" stroke="#a79a81" stroke-width=".7"/>
+            <path d="M23 22 47 7h124l-19 15m19-15v50l-19 16m-129-7h-6V28l6-6h129v51H23V22Z" fill="#f4ecda" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+            <rect x="30" y="28" width="88" height="36" rx="3" stroke="currentColor" stroke-width="1.2"/>
+            <path d="M34 62 65 30m-19 32 31-32m-20 32 31-32m-20 32 31-32m-20 32 31-32m-20 32 25-26m-14 26 14-15" stroke="#b8aa8f" stroke-width=".65"/>
+            <path d="M122 23v49m35-41 9-7m-9 13 9-7m-9 13 9-7m-9 13 9-7m-9 13 9-7" stroke="currentColor" stroke-width=".85"/>
+            <rect x="128" y="30" width="17" height="8" rx="1" fill="#e96031" stroke="currentColor"/>
+            <circle cx="136.5" cy="55" r="7.5" stroke="currentColor" stroke-width="1.2"/>
+            <path d="M136.5 49v4m-106 20v5h12v-5m93 0v5h12v-5m27-62h10m-5-5v10" stroke="currentColor" stroke-width="1.2"/>
+          </svg>
+          <span>ФИГ. 01 <b>/</b> МОДЕЛЬ МС–01</span>
+        </div>
+      </section>
+
+      <section class="appliance" aria-label="Мессенджер МС–01">
+        <div class="chassis-label" aria-hidden="true"><span><b></b> МС–01 <i></i> ПАНЕЛЬ СВЯЗИ</span><span class="vents"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+        <div class="machine-layout">
+          <div class="screen" id="screen">
+            <aside class="sidebar" id="sidebar">
+              <div class="sidebar-heading"><span>КАНАЛЫ</span><span class="room-count">03</span></div>
+              <nav class="channels" id="channels" aria-label="Каналы"></nav>
+              <button class="profile" id="profile" type="button" data-action="profile">
+                <span class="profile-icon"><svg><use href="#i-user"/></svg></span>
+                <span class="profile-text"><strong id="profile-name">Гость</strong><small>ВАШ ПОЗЫВНОЙ</small></span>
+                <svg class="profile-edit"><use href="#i-edit"/></svg>
+              </button>
+            </aside>
+
+            <section class="conversation" aria-labelledby="room-name">
+              <header class="conversation-head">
+                <button class="mobile-channels" type="button" data-action="channels" aria-label="Каналы" aria-expanded="false" aria-controls="sidebar"><svg><use href="#i-grid"/></svg></button>
+                <span id="room-icon" class="icon-tile orange"><svg><use href="#i-wave"/></svg></span>
+                <div class="room-info"><h2 id="room-name">Кухня</h2><p id="room-label">ОБЩИЙ ЭФИР</p></div>
+                <span class="room-signal" id="room-signal" data-state="connecting"><i></i><span id="signal-text">ПОДКЛЮЧЕНИЕ</span></span>
+              </header>
+              <div class="transcript" id="transcript" tabindex="0" aria-label="Переписка" aria-live="polite">
+                <div class="history" id="history"><p class="empty-chat">Настраиваем частоту…</p></div>
+              </div>
+              <form class="composer" id="composer">
+                <div class="compose-box">
+                  <label for="message" class="sr-only">Сообщение</label>
+                  <textarea id="message" name="message" rows="1" maxlength="600" placeholder="Написать сообщение…" required></textarea>
+                  <button class="send-button" type="submit" aria-label="Отправить сообщение" title="Отправить сообщение"><svg><use href="#i-send"/></svg></button>
+                </div>
+                <p class="composer-status" id="composer-status" role="status">Enter — отправить <span>·</span> Shift + Enter — новая строка</p>
+              </form>
+            </section>
+          </div>
+
+          <aside class="console" aria-label="Управление микроволновкой">
+            <div class="console-label"><span>УПРАВЛЕНИЕ</span><svg><use href="#i-zap"/></svg></div>
+            <div class="display" role="img" aria-label="Частота 2,45 гигагерца">
+              <span class="display-cap"><i></i> ПРИЁМ СИГНАЛА</span>
+              <div class="display-line"><span id="digits" class="digits">02:45</span><span class="display-unit">ГГц</span></div>
+            </div>
+            <div class="controls">
+              <button class="control" type="button" data-action="channels" aria-expanded="false" aria-controls="sidebar"><svg><use href="#i-grid"/></svg><span>КАНАЛЫ</span></button>
+              <button class="control" type="button" data-action="share"><svg><use href="#i-link"/></svg><span>ССЫЛКА</span></button>
+              <button class="control" id="sound-button" type="button" data-action="sound" aria-pressed="false"><svg><use href="#i-muted"/></svg><span>ЗВУК</span></button>
+              <button class="control" type="button" data-action="help"><svg><use href="#i-help"/></svg><span>СПРАВКА</span></button>
+            </div>
+            <div class="tuner">
+              <span class="tuner-mark mark-one">01</span><span class="tuner-mark mark-two">02</span><span class="tuner-mark mark-three">03</span>
+              <button class="dial" id="dial" type="button" data-action="next" aria-label="Следующий канал" title="Следующий канал"><span class="dial-face"><i></i></span></button>
+              <span class="tuner-caption">НАСТРОЙКА КАНАЛА</span>
+            </div>
+            <button class="start-button" type="button" data-action="start"><svg><use href="#i-play"/></svg> СТАРТ</button>
+          </aside>
+        </div>
+        <div class="chassis-bottom" aria-hidden="true"><span><b></b> MICROWAVE COMMUNICATION SYSTEM</span><span>2.45 GHz <b>∕</b> 01</span></div>
+      </section>
+
+      <noscript><p class="noscript">Включите JavaScript, чтобы открыть каналы и отправлять сообщения.</p></noscript>
+      <footer class="footer"><span><svg><use href="#i-oven"/></svg> МИКРОСВЯЗЬ <b>/</b> МС–01</span><span>БЕЗ РАЗОГРЕВА ЕДЫ <b>·</b> ТОЛЬКО СООБЩЕНИЯ</span></footer>
+    </main>
+
+    <dialog id="dialog" class="dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" type="button" data-action="close" aria-label="Закрыть"><svg><use href="#i-close"/></svg></button>
+      <p class="dialog-kicker">МИКРОСВЯЗЬ / МС–01</p>
+      <h2 id="dialog-title"></h2>
+      <div id="dialog-body"></div>
+    </dialog>
+
+    <template id="help-content">
+      <p>Микросвязь — это браузерный мессенджер с панелью управления как у микроволновки.</p>
+      <ol><li>Выбери канал в списке или нажми на круглую ручку.</li><li>Задай позывной и напиши сообщение.</li><li>Нажми «Старт» или Enter. Чтобы позвать друга, отправь ему ссылку на канал.</li></ol>
+      <p class="dialog-note">Каналы открыты: любой посетитель может читать сообщения и писать в эфир. Не отправляй личные данные.</p>
+    </template>
+    <template id="profile-content">
+      <form id="profile-form" class="dialog-form">
+        <label for="nickname">Как тебя представить в эфире?</label>
+        <input id="nickname" name="nickname" maxlength="24" required autocomplete="nickname">
+        <button type="submit" class="dialog-primary">Сохранить позывной</button>
+      </form>
+    </template>
+    <template id="share-content">
+      <form id="share-form" class="dialog-form">
+        <label for="room-link">Отправь эту ссылку, чтобы позвать друга:</label>
+        <input id="room-link" name="room-link" readonly>
+        <button type="submit" class="dialog-primary">Скопировать ссылку</button>
+      </form>
+    </template>
+    <div class="toast" id="toast" role="status" hidden></div>
+  </body>
+</html>

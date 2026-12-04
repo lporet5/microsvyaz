@@ -1,0 +1,11 @@
+{
+  "name": "microsvyaz",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@netlify/database": "latest",
+    "@netlify/server": "latest",
+    "drizzle-orm": "latest",
+    "hono": "latest"
+  }
+}
